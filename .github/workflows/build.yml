@@ -1,3 +1,4 @@
+
 name: Crear APK de LectorDialogos
 
 on:
@@ -31,10 +32,11 @@ jobs:
           gradle-version: '8.9'
 
       - name: Compilar APK
-        run: gradle --no-daemon -p proyecto/LectorDialogos assembleDebug
+        run: gradle --no-daemon -Pkotlin.jvm.target.validation.mode=warning -p proyecto/LectorDialogos assembleDebug
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
         with:
           name: LectorDialogos-APK
           path: proyecto/LectorDialogos/app/build/outputs/apk/debug/app-debug.apk
+          
