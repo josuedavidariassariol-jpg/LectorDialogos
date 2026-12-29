@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extraer proyecto
-        run: unzip -o LectorDialogos-proyecto.zip -d proyecto
+        run: unzip -o LectorDialogos-proyecto-corregido.zip -d proyecto
 
       - name: Instalar Java 17
         uses: actions/setup-java@v4
